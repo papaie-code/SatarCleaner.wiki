@@ -1,0 +1,1 @@
+[how to create youre own module](https://github.com/papaie-code/SatarCleaner/wiki#this-is-how-to-create-youre-own-module)
